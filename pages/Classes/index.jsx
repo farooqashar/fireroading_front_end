@@ -1,18 +1,13 @@
 import Head from 'next/head';
 import Link from 'next/link';
-import React, { useState, useEffect } from "react";
-import Button from '@material-ui/core/Button';
-import Typography from '@material-ui/core/Typography';
-import axios from "axios";
-import Card from '@material-ui/core/Card';
-import CardActions from '@material-ui/core/CardActions';
-import CardActionArea from '@material-ui/core/CardActionArea';
-import CardContent from '@material-ui/core/CardContent';
-import CardHeader from '@material-ui/core/CardHeader';
+import React, { useState } from "react";
+import Typography from '@mui/material/Typography';
+import Card from '@mui/material/Card';
+import CardContent from '@mui/material/CardContent';
 import styles from '..//app.module.css';
-import Breadcrumbs from '@material-ui/core/Breadcrumbs';
-import TextField from '@material-ui/core/TextField';
-import Autocomplete from '@material-ui/lab/Autocomplete';
+import Breadcrumbs from '@mui/material/Breadcrumbs';
+import TextField from '@mui/material/TextField';
+import Autocomplete from '@mui/material/Autocomplete';
 import Course from "./Class";
 
 
@@ -24,12 +19,6 @@ export default function Classes(props) {
  }
 
     const [course,setCourse] = useState("6.009")
-    const [data,setData] = useState(props.data)
-
-    // axios.get(`https://fireroad.mit.edu/courses/lookup/${course}`).then(res => {
-    //     const classData = res.data;
-    //     setData(classData);
-    //   })
 
   // // Similar to componentDidMount and componentDidUpdate:
   // useEffect(() => {
@@ -50,7 +39,7 @@ export default function Classes(props) {
         backgroundColor: 'rgb(224, 20, 20)'}} variant="outlined">
 
             <Breadcrumbs aria-label="breadcrumb">
-              <Link color="primary" href="/" onClick={(event) => event.preventDefault()}>
+              <Link href="/">
                 Home Page
               </Link>
             </Breadcrumbs>
@@ -158,6 +147,5 @@ const relevant_courses = ['18.06',
  '21G.593',
  '21G.591',
  '21G.593']
-
 
 
