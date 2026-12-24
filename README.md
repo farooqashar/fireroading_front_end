@@ -12,15 +12,17 @@ Live site: https://fireroad053.vercel.app/
 
 ## Tech stack
 
-- Next.js 10, React 17
-- Material-UI v4 (`@material-ui/core`, `@material-ui/lab`, `@material-ui/icons`)
-- axios
+- Next.js 15, React 18
+- Material UI v5 (`@mui/material`, `@mui/icons-material`)
+- Browser Fetch API for course lookups
 - Hosted on Vercel
 
 ## Run locally
 
+Use Node.js 24 locally or on Vercel.
+
 ```bash
-npm install
+npm ci
 npm run dev      # development server on http://localhost:3000
 npm run build    # production build
 npm start        # serve the production build
